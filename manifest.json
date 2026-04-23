@@ -1,0 +1,21 @@
+{
+  "name": "BioChain",
+  "short_name": "BioChain",
+  "description": "Tactical radioactive chain reaction game.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0a0b0d",
+  "theme_color": "#39ff14",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
